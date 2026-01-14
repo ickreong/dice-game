@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>주사위</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 120px;
+    }
+    button {
+      font-size: 30px;
+      padding: 20px 40px;
+    }
+    #dice {
+      font-size: 100px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎲 주사위 던지기</h1>
+<button onclick="rollDice()">던지기</button>
+<div id="dice">?</div>
+
+<script>
+function rollDice() {
+  document.getElementById("dice").innerText =
+    Math.floor(Math.random() * 6) + 1;
+}
+</script>
+
+</body>
+</html>
